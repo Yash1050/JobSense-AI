@@ -1,0 +1,1 @@
+I was unable to access your job application emails from the last 24 hours due to an authorization issue with the email token. Please ensure your email account is properly connected and authorized so I can retrieve and analyze your job application emails accurately. Let me know when the access is restored or if you want to try another method.

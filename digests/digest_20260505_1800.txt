@@ -1,0 +1,20 @@
+FINAL DAILY JOB APPLICATION DIGEST REPORT
+
+SUMMARY:
+- Total emails found: 0 (Failed to retrieve due to authorization error)
+- Breakdown by type: None available
+
+EMAIL BREAKDOWN:
+- No emails retrieved to analyze.
+
+ACTION ITEMS:
+- Resolve the Gmail authorization/token issue to access recent job application emails.
+- Retry fetching emails after authorization issue is fixed.
+
+OVERALL SENTIMENT:
+- Unable to assess job search progress due to lack of new email data.
+
+ADVICE:
+1. Ensure your email tools and integrations have proper and up-to-date authorization to avoid missing critical job communication.
+2. Regularly check your email access permissions for third-party apps.
+3. Manually review your email inbox for any urgent job application updates until authorization issues are resolved.

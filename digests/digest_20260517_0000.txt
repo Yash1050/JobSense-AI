@@ -1,0 +1,25 @@
+No job application emails could be retrieved from the Gmail account in the last 24 hours due to an access issue.
+
+Final Answer:
+
+DAILY JOB APPLICATION DIGEST REPORT
+
+1. SUMMARY:
+- Total emails found: 0
+- Breakdown by type: N/A
+
+2. EMAIL BREAKDOWN:
+- No new job application emails to analyze.
+
+3. ACTION ITEMS:
+- Check Gmail account access permissions and resolve the invalid grant error.
+- Manually review your email inbox to ensure no important job-related emails were missed.
+- Ensure your job application tracking system is up to date with any recent communications.
+
+4. OVERALL SENTIMENT:
+- Unable to assess today's job search status due to lack of email data.
+
+5. ADVICE:
+- Verify your Gmail account connection to allow proper retrieval of job-related emails.
+- Regularly monitor your spam and other folders to avoid missing important application updates.
+- Keep an updated log of all job applications and communications to stay organized even when automated tools face issues.

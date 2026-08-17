@@ -1,0 +1,1 @@
+I was unable to fetch job application emails from the last 24 hours due to an authorization error with the email access token (Token has been expired or revoked). Please refresh the authentication or provide a valid token so I can access your emails and generate the job application digest report.

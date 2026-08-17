@@ -1,0 +1,1 @@
+No job application emails could be retrieved from Gmail due to an expired or revoked access token. Please reauthorize or refresh the Gmail access credentials and try again.

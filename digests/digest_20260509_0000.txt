@@ -1,0 +1,25 @@
+No job application emails could be retrieved from the Gmail account in the last 24 hours due to an authentication error with the email access token. Therefore, I have no new data on job application status to report or analyze.
+
+Final Daily Job Application Digest Report:
+
+1. SUMMARY:
+- Total emails found: 0
+- Breakdown by type: None retrieved due to access issue.
+
+2. EMAIL BREAKDOWN:
+- No emails available to analyze.
+
+3. ACTION ITEMS:
+- Resolve Gmail access token issue to enable email retrieval.
+- Manually check your email job application folder for new messages.
+- Once access is restored, re-run the email analysis for updated insights.
+
+4. OVERALL SENTIMENT:
+- Unable to assess job search progress from emails today due to lack of data.
+
+5. ADVICE:
+- Ensure your Gmail integration permissions are current to avoid token expiration or revocation.
+- Regularly backup and review your job application emails manually.
+- Stay proactive in your job search by following up on any known pending applications independently.
+
+Please fix the email access and try again tomorrow for a comprehensive job application update.

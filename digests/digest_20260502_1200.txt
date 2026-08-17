@@ -1,0 +1,43 @@
+Daily Job Application Digest Report
+Date: 02 May 2026
+
+1. SUMMARY:
+- Total job-related emails found in the last 24 hours: 5
+- Breakdown by type:
+  • Acknowledgement of application: 2 (USG Corporation, Tempus)
+  • Status update / reminder: 1 (SCALIS EarlyCareers application expiry)
+  • Automated job application analysis reports: 4 (from Yash's Job Agent, repeated reports likely on performance or stats)
+- No interview invites, offer letters, or rejections were found in today's emails.
+
+2. EMAIL BREAKDOWN:
+- USG Corporation
+  Role: AI Engineer
+  Status: Application received, under initial review
+  Action needed: Consider filling out profile for better engagement
+- Tempus
+  Role: Not specified
+  Status: Application acknowledged
+  Action needed: None immediately, wait for update
+- SCALIS EarlyCareers
+  Role: Internship (implied)
+  Status: Application expiring soon reminder
+  Action needed: If interested, take action before expiry on Sunday
+- Yash's Job Agent Reports (multiple)
+  Status: Informational, reflecting job application progress and stats
+  Action needed: Review reports for insights (not provided in email body)
+
+3. ACTION ITEMS:
+- Follow up or engage further with USG Corporation by filling out profile as suggested to stay updated
+- Verify SCALIS EarlyCareers application status and decide if you want to extend or reapply before expiration (Sunday)
+- Monitor for interview invites or additional responses from Tempus and others
+- Review detailed Job Agent reports offline for strategy refinements
+
+4. OVERALL SENTIMENT:
+The job search appears steady but slow-paced today. You have acknowledgements indicating your applications are being processed, but no interview calls or rejections to advance or pivot from at this time. Keep consistent applications and engagement.
+
+5. ADVICE:
+- Proactively follow up with companies that acknowledge applications to show interest and secure a spot in their process.
+- Don’t wait on expiring application windows; act timely to renew or apply to maximize chances.
+- Review any analytics or insights your Job Agent provides to identify gaps or optimize your application tactics.
+
+Stay persistent and use today to engage and prepare for next steps. Every step forward builds momentum.

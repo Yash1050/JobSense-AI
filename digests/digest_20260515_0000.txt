@@ -1,0 +1,1 @@
+No job application emails could be retrieved from the Gmail account in the last 24 hours due to an authentication error (token expired or revoked). Please reauthorize or reconnect the email account to allow retrieval of job application emails for analysis.

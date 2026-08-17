@@ -1,0 +1,1 @@
+No job application emails from the last 24 hours could be retrieved due to an authentication error with access tokens. Please verify your email sync permission or try again later. No application status updates are available for analysis at this time.

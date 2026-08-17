@@ -1,0 +1,1 @@
+No job application emails could be retrieved due to an authentication error with the email tool. Please ensure the email access permissions are up to date and try again to get the latest application email analysis.

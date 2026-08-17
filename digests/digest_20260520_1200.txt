@@ -1,0 +1,1 @@
+No job application emails could be retrieved from Gmail in the last 24 hours due to an access error. Please ensure mailbox permissions are properly set or try again later. Without new emails, no updated job application analysis can be provided today.

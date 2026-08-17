@@ -1,0 +1,1 @@
+No job application emails from the last 24 hours could be retrieved due to an authentication error with the email access token. Please reauthorize or check email access settings to enable fetching job-related emails for analysis.

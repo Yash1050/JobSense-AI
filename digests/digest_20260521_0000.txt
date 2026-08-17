@@ -1,0 +1,1 @@
+No job application emails were retrieved in the last 24 hours due to an access error. Please ensure the Gmail integration is properly connected and try again.

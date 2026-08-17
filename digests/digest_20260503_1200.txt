@@ -1,0 +1,40 @@
+DAILY JOB APPLICATION DIGEST REPORT
+Date: 03 May 2026
+
+1. SUMMARY:
+- Total job-related emails found: 15
+- Breakdown by type:
+  * Acknowledgements (application received): 9
+  * Rejections: 1
+  * Action required (survey/follow-up): 1
+  * Offers: 0
+  * Status updates: 0
+  * Others (offers/promotions unrelated to job): 1
+
+2. EMAIL BREAKDOWN:
+- SoFi, Intern Data Scientist role: Acknowledgement received. Status: Application received, under review. No immediate action needed.
+- PACCAR Inc., Data Analyst Intern Fall 2026: Rejection received. No action.
+- Stellar Senior Living: Action required to complete a brief survey for next step. Action needed: Complete survey.
+- Rocket Lawyer: Acknowledgement received. Status: Application received. No immediate action.
+- Pogo Technologies: Acknowledgement received. Status: Application received. No immediate action.
+- Tatari: Acknowledgement received. Status: Application received. No immediate action.
+- Scale AI: Acknowledgement received. Status: Application received. No immediate action.
+- USG/CGC, AI Engineer role: Acknowledgement received with suggestion to update profile. Suggested action: Update profile for better notifications.
+- Other emails: Some promotional and system-generated job application analyses; no direct action needed.
+
+3. ACTION ITEMS:
+- Complete the survey requested by Stellar Senior Living.
+- Update profile and provide additional information for USG/CGC application.
+
+4. OVERALL SENTIMENT:
+- The job search is progressing steadily with multiple applications acknowledged and under review.
+- Rejection from PACCAR is a setback but expected as part of the process.
+- No interview invitations or job offers have been received yet.
+- There is engagement from employers requesting additional information or next steps, which indicates interest.
+
+5. ADVICE:
+- Prioritize completing required follow-ups, such as surveys or profile updates, promptly to maintain momentum.
+- Consider setting reminders to check application portals like MyGreenhouse for status updates to stay timely informed.
+- Review and tailor your applications to increase match quality, aiming to convert more acknowledgments into interview opportunities.
+
+Stay consistent and proactive!

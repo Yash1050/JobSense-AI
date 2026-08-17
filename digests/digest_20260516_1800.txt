@@ -1,0 +1,3 @@
+No job application emails from the last 24 hours could be retrieved due to an authentication error with the email account. Please check the account permissions or reconnect the email service to enable fetching of the latest job-related emails.
+
+Without current email data, no summary, breakdown, action items, sentiment, or advice can be provided at this time.

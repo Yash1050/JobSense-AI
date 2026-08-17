@@ -1,0 +1,1 @@
+I was unable to access the job application emails from the last 24 hours due to an authentication token error with the email tool. Please ensure the email access permissions are active and try again. Without the emails, I cannot generate the job application digest report.

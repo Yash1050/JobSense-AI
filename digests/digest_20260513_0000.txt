@@ -1,0 +1,1 @@
+No job application emails could be retrieved from the Gmail account in the last 24 hours due to an authorization error (token expired or revoked). Please check the Gmail integration authorization and try again to get the latest job application email updates.

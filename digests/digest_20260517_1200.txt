@@ -1,0 +1,1 @@
+No job application emails were retrieved from the last 24 hours due to an access issue. Please ensure the Gmail integration is properly authorized and try again. Without email data, I cannot provide a job application summary or actionable advice today.

@@ -1,0 +1,1 @@
+I was unable to retrieve job application emails due to an authorization issue with access to the email account. Please check and renew the necessary permissions or provide access again. Without the email data, I cannot analyze or generate a job application digest report.

@@ -1,0 +1,1 @@
+No job application emails from the last 24 hours could be retrieved due to an authentication issue with the Gmail tool. Please ensure the email access permissions are correctly set or try again later. If you have any emails you can forward or paste here, I can analyze them manually.

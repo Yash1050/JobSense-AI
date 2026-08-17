@@ -1,0 +1,1 @@
+I was unable to access job application emails from the last 24 hours due to an authentication error with the Gmail tool. Please check the email account's permissions and token status, then try again.

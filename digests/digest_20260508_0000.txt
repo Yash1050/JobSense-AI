@@ -1,0 +1,1 @@
+No job application emails could be retrieved due to an expired or revoked access token. Please reconnect your email account or update permissions to allow fetching job-related emails. Without the email data, I cannot produce the job application digest report.

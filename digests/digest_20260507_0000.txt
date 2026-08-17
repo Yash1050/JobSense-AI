@@ -1,0 +1,1 @@
+No job application emails from the last 24 hours could be retrieved due to an authentication error with the email access token. Please ensure that the email account is correctly linked and authorized for access. Once resolved, I can analyze the emails and provide a detailed job application digest report.

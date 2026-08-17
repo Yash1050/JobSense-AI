@@ -1,0 +1,1 @@
+I was unable to access the job application emails from your Gmail account due to an authentication issue (token expired or revoked). Please check your Gmail account's permissions and reauthorize access for the job application reader tool, then I can proceed to fetch and analyze your emails.

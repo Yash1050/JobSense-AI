@@ -1,0 +1,1 @@
+I was unable to fetch job application emails due to an authentication error with the Gmail tool. Please reauthorize access or provide the emails for analysis.

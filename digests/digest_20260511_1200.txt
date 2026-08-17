@@ -1,0 +1,1 @@
+No job application emails from the last 24 hours could be retrieved due to expired or revoked access credentials. Please reauthorize the email access to allow fetching and analysis of your recent job application communications.

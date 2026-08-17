@@ -1,0 +1,1 @@
+I was unable to access your Gmail to retrieve job application emails from the last 24 hours due to an expired or revoked token. Please reauthorize or provide access so I can fetch the emails and generate your job application digest report.

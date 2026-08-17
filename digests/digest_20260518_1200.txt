@@ -1,0 +1,25 @@
+No job application emails were retrieved in the last 24 hours due to an error accessing the inbox.
+
+FINAL DAILY JOB APPLICATION DIGEST REPORT:
+
+1. SUMMARY:
+- Total emails found: 0
+- Breakdown by type: No data available
+
+2. EMAIL BREAKDOWN:
+- No emails to analyze
+
+3. ACTION ITEMS:
+- Since no new application emails were found, review your job application tracker manually to ensure no missed communications.
+- Verify your email account permissions and connection settings for job-related emails.
+- Consider checking spam/junk folders for any missed job emails.
+
+4. OVERALL SENTIMENT:
+- Unable to assess job search progress today due to lack of new email data.
+
+5. ADVICE:
+- Troubleshoot email access issues quickly to avoid missing critical job communications.
+- Proactively follow up on outstanding applications if no responses are received within expected timelines.
+- Keep a manual backup of application statuses while technical issues are resolved.
+
+Please let me know if you want me to retry fetching emails or assist with any other job search tasks.

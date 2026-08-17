@@ -1,0 +1,1 @@
+No job application emails were retrieved from Gmail in the last 24 hours due to a technical issue. Therefore, no analysis or report can be generated at this time. Please try reconnecting your email service or check for any authentication issues, then attempt again later to get an updated job application digest.

@@ -1,0 +1,23 @@
+No job application emails from the last 24 hours could be retrieved due to an access issue. Therefore, no new application updates, interview invites, rejections, offers, or status updates are available for analysis.
+
+Final Report - Job Application Digest:
+
+1. SUMMARY:
+- Total emails found: 0
+- Breakdown by type: N/A
+
+2. EMAIL BREAKDOWN:
+- No emails to report
+
+3. ACTION ITEMS:
+- None identified from recent emails
+
+4. OVERALL SENTIMENT:
+- Neutral, no new information to assess job search progress today.
+
+5. ADVICE:
+- Check your email access permissions to ensure job-related emails can be retrieved.
+- Continue to proactively search and apply while monitoring your inbox regularly.
+- Set up alerts or filters specifically for job application emails to stay organized.
+
+Please ensure email access is restored for more detailed daily updates.

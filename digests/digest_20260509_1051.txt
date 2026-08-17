@@ -1,0 +1,1 @@
+I was unable to retrieve job application emails from the last 24 hours due to an authentication issue with the email tool (token expired or revoked). Please reauthorize the email access or provide the emails manually for analysis.

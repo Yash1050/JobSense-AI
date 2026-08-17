@@ -1,0 +1,31 @@
+Daily Job Application Digest Report - 30 April 2026
+
+1. SUMMARY:
+Total emails found: 10
+Breakdown by type:
+- Rejection: 2 (Reflection AI, DeepIntent)
+- Offer: 1 (YES BANK)
+- Status update: 0
+- Interview invite: 0
+- Acknowledgement/Other (Automated Job Application Analysis emails): 7
+
+2. EMAIL BREAKDOWN:
+- YES BANK: Role unspecified ("V.I.P. YES BANK offer for APR 2026"), status: Offer received. Action needed: Review offer details and decide whether to accept or negotiate.
+- Reflection AI: Role - Member of Technical Staff - Data Quality Engineer (Post-training), status: Rejected. Action needed: None; move on to next opportunities.
+- DeepIntent: Role - Applied AI Engineer, status: Rejected. Action needed: None; move on to next opportunities.
+- Multiple automated job application analysis emails from Yash's Job Agent: Status - informational, no direct action required beyond continuing application efforts.
+
+3. ACTION ITEMS:
+- Carefully review the YES BANK offer email and respond accordingly (accept, negotiate, or request more information).
+- No response needed for rejections; focus on submitting new applications.
+- Continue to review automated analysis reports to track progress and adjust application strategy if needed.
+
+4. OVERALL SENTIMENT:
+The job search is progressing with an offer received from YES BANK, which is positive. However, there were also two rejections from Reflection AI and DeepIntent, reflecting the competitive nature of the market. The receipt of multiple analysis emails shows consistent effort on applications, which is encouraging.
+
+5. ADVICE:
+- Prioritize the YES BANK offer by thoroughly understanding the terms and preparing any questions before responding.
+- Use rejections as learning opportunities: review if your application or interview approach could be improved for similar roles.
+- Maintain consistency in applications while also tailoring each application carefully to stand out in competitive processes.
+
+Stay focused and proactive. Each interaction brings you closer to the right opportunity.

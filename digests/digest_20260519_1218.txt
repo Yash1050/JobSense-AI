@@ -1,0 +1,1 @@
+No job application emails from the last 24 hours could be retrieved due to an access error. Please ensure the email account is properly connected and try again later.

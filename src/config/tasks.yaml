@@ -1,0 +1,18 @@
+analyze_job_emails:
+  description: >
+    Use the Gmail tool to fetch all job application emails from the last 24 hours.
+    Then analyze each email and produce a single consolidated report that includes:
+    
+    1. SUMMARY: Total emails found, breakdown by type (interview invite, rejection, 
+       offer, status update, acknowledgement)
+    2. EMAIL BREAKDOWN: For each email — company name, role, status, and what action 
+       (if any) is needed
+    3. ACTION ITEMS: List of things you need to do today (reply, schedule interview, 
+       fill out form, etc.)
+    4. OVERALL SENTIMENT: How is the job search going based on today's emails?
+    5. ADVICE: 2-3 honest tips based on what the emails say about your job search
+    
+  expected_output: >
+    A well-formatted daily job application digest report in plain text.
+    It should be concise, honest, and immediately actionable.
+  agent: job_application_analyst

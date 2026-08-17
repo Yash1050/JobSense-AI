@@ -1,0 +1,1 @@
+No job application emails from the last 24 hours could be retrieved due to expired or revoked access token for Gmail. Please refresh the authentication token and try again to fetch the emails for analysis.

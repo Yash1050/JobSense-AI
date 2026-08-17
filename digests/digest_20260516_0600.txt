@@ -1,0 +1,1 @@
+No job application emails could be retrieved from the last 24 hours due to an authentication error with the Gmail tool. Therefore, no new job application updates or actions are available to report at this time. Please ensure the email access permissions are valid and try again later.

@@ -1,0 +1,1 @@
+I was unable to fetch job application emails from the last 24 hours due to an authorization error ("Token has been expired or revoked"). Please reconnect or reauthorize the email access to proceed with fetching and analyzing your job application emails.

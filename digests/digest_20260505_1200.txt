@@ -1,0 +1,1 @@
+I am unable to access job application emails from the last 24 hours due to an expired or revoked token. Please refresh your Gmail authentication credentials and try again.

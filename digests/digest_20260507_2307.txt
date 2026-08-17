@@ -1,0 +1,1 @@
+No job application emails were retrieved in the last 24 hours due to an authorization error with the email tool. Please ensure the email access permissions are correctly set and try again. Without access to the application emails, I cannot provide a summary or actionable advice for today.

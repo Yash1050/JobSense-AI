@@ -1,0 +1,1 @@
+There was an error accessing the Gmail account due to an expired or revoked token. I am unable to retrieve job application emails from the last 24 hours at this moment. Please reauthorize or provide access for me to proceed with the analysis.

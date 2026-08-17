@@ -1,0 +1,42 @@
+Daily Job Application Digest Report - 30 April 2026
+
+1. SUMMARY:
+- Total job-related emails found: 12
+- Breakdown by type:
+  - Rejection emails: 2 (Reflection AI, DeepIntent)
+  - Status update: 1 (Reflection AI - rejection)
+  - Acknowledgements/Automated analyses: 8 (from Yash's Job Agent)
+  - Promotional/non-job related: 1 (Chase Sapphire Reserve offer)
+
+2. EMAIL BREAKDOWN:
+- Reflection AI
+  Role: Member of Technical Staff - Data Quality Engineer (Post-training)
+  Status: Rejected
+  Action: None, consider applying elsewhere.
+- DeepIntent
+  Role: Applied AI Engineer
+  Status: Rejected
+  Action: None, keep applying.
+- Yash's Job Agent Automated Reports
+  Role: Various (not specified in emails)
+  Status: Analytical updates
+  Action: Review attached PDFs for detailed insights and next steps.
+- Chase Sapphire Reserve
+  Role: Not job-related (credit card offer)
+  Status: Promotional
+  Action: None related to job search.
+
+3. ACTION ITEMS:
+- Review the PDF reports from Yash’s Job Agent for detailed application insights.
+- Continue applying to new roles based on learnings from rejection emails.
+- No immediate follow-up required for rejection emails.
+
+4. OVERALL SENTIMENT:
+The job search currently faces setbacks with two rejections, but automated reports suggest ongoing application activity. Consistent application efforts remain important. No new interview invites or offers were received today.
+
+5. ADVICE:
+- Keep applying consistently; rejections are part of the process.
+- Review automated analysis reports carefully to identify patterns or areas to improve in your applications.
+- Consider seeking feedback from applications or networking to enhance your profile and chances.
+
+Stay motivated—each step moves you closer to your goal.

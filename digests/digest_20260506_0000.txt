@@ -1,0 +1,1 @@
+I am currently unable to access your job application emails due to an expired or revoked authorization token. Please reauthorize the email access so I can retrieve and analyze your emails accurately.

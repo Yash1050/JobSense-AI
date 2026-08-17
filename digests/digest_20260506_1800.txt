@@ -1,0 +1,1 @@
+No job application emails from the last 24 hours could be retrieved due to an access issue with the email token being expired or revoked. Please refresh or reconnect the email service to enable fetching the latest application emails for analysis.
