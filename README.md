@@ -13,21 +13,21 @@ An AI-powered daily digest for your job search. It reads job-related emails from
 
 ```
 JobApplication/
-??? src/
-?   ??? main.py                 # Entry point
-?   ??? crew.py                 # CrewAI crew definition
-?   ??? config/
-?   ?   ??? agents.yaml         # Agent role and goals
-?   ?   ??? tasks.yaml          # Digest task instructions
-?   ??? tools/
-?       ??? gmail_tool.py       # Gmail reader
-?       ??? pdf_generator.py    # PDF report builder
-?       ??? email_sender.py     # SMTP email delivery
-??? digests/                    # Generated reports
-??? requirements.txt
-??? .env                        # Email credentials (not committed)
-??? credentials.json            # Google OAuth client (not committed)
-??? token.pickle                # Gmail auth token (not committed)
+|-- src/
+|   |-- main.py                 # Entry point
+|   |-- crew.py                 # CrewAI crew definition
+|   |-- config/
+|   |   |-- agents.yaml         # Agent role and goals
+|   |   `-- tasks.yaml          # Digest task instructions
+|   `-- tools/
+|       |-- gmail_tool.py       # Gmail reader
+|       |-- pdf_generator.py    # PDF report builder
+|       `-- email_sender.py     # SMTP email delivery
+|-- digests/                    # Generated reports
+|-- requirements.txt
+|-- .env                        # Email credentials (not committed)
+|-- credentials.json            # Google OAuth client (not committed)
+`-- token.pickle                # Gmail auth token (not committed)
 ```
 
 ## Prerequisites
